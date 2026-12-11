@@ -1,0 +1,2 @@
+# CaroBot
+A Discord bot
